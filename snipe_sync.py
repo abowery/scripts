@@ -5,7 +5,8 @@ import re
 import html
 from datetime import datetime
 
-# This script is for daily syncing users into the Snipe-IT asset management system
+# This script is for daily syncing users into the Snipe-IT asset management system, it interacts with a database to get new users and then updates Snipe-IT, it also 
+# checks whether some users have been removed from the database, if so it deactivates them and set the end date to the current date
 
 API_KEY = "API_KEY"
 
